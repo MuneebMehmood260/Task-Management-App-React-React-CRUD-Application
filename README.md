@@ -1,4 +1,4 @@
-🧩 Assignment 6: React CRUD Application
+🧩 Assignment 7: React CRUD Application
 📌 Project Title
 Task Management App (React)
 🛠️ Technologies
